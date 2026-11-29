@@ -1,21 +1,22 @@
-<div align="center">
+ <div align="center">
 
 <img src="assets/name-banner.png" width="620" alt="Muhammad Hamza Siddique"/>
 
-<br>
+<br/>
 
-### Network Engineer • CCNA 200-301
+### SOC Analyst • Cybersecurity Analyst • Network Security
 
-*Building Secure Networks • Learning Cybersecurity*
+*Building Defensive Security Skills • Investigating Threats • Securing Networks*
 
-<br>
+<br/>
 
+<img src="https://img.shields.io/badge/SOC_Analyst-00D4FF?style=flat-square&logo=shield&logoColor=0d1117"/>
+<img src="https://img.shields.io/badge/Cybersecurity-10B981?style=flat-square&logo=datadog&logoColor=white"/>
+<img src="https://img.shields.io/badge/CCNA_200--301-Completed-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wazuh-SIEM-10B981?style=flat-square&logo=securityscorecard&logoColor=white"/>
 
-<br><br>
+<br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-M%20Hamza%20Siddique-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-malik-791ba8301/)
 &nbsp;
@@ -38,25 +39,30 @@
 ```yaml
 name       : M Hamza Siddique
 location   : Gujranwala, Pakistan 🇵🇰
-pursuing   : Cisco CCNA 200-301
-training   : Cybersecurity Analyst + Linux
-method     : Daily hands-on labs
-goal       : Network / Cybersecurity Analyst
-principle  : Build. Document. Share.
+education  : BS Information Technology
+focus      : SOC Analysis & Cybersecurity
+training   : CCNA 200-301 — Completed
+experience : ISPR & TechBiz Internships
+tools      : Wazuh, Linux, Wireshark
+approach   : Hands-on labs & investigations
+goal       : SOC Analyst / Blue Team
+principle  : Build. Investigate. Document. Share.
 ```
 
 ### 🎯 Current Focus
 
-- 🔬 **21 CCNA labs** completed — ACLs, NTP, DNS, DHCP, SNMP, OSPF, HSRP & more
-- 🐧 **Linux training** — log analysis, `grep`, `find`, user/group enumeration
-- 🛡️ Building toward **Cybersecurity Analyst** with SIEM & threat detection skills
-- 🌐 Sharing everything on **GitHub** & **LinkedIn**
-- 📡 Next: **NAT/PAT · WAN · Syslog**
+- 🛡️ **SOC Operations** — security monitoring, log analysis, and incident investigation
+- 🔎 **Threat Detection** — Windows Event Logs, Sysmon, and MITRE ATT&CK
+- 📊 **SIEM** — hands-on Wazuh deployment, ingestion, and security monitoring
+- 🐧 **Linux** — command-line operations, permissions, and log analysis
+- 🌐 **Network Security** — CCNA 200-301 training and practical labs completed
+- 🧪 **Security Projects** — controlled keylogger and ransomware simulations
+- 🚀 **Detection Engineering** — developing AgenticDetect as a final-year project
 
 </td>
 <td width="45%" align="center" valign="top">
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" style="max-width:280px;" alt="coding gif"/>
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" style="max-width:280px;" alt="coding animation"/>
 
 </td>
 </tr>
@@ -66,138 +72,214 @@ principle  : Build. Document. Share.
 
 <div align="center">
 
-## ◈ Tech Stack & Skills
+## ◈ Professional Experience & Training
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="100%">
+
+### 🛡️ SOC Analyst Intern — TechBiz Security Academy
+
+**Six-week cybersecurity internship · October–November 2026**
+
+- Completed practical cybersecurity assignments covering SOC fundamentals and security operations.
+- Worked with Linux fundamentals, Windows Event Logs, and log analysis.
+- Studied malware, common attacks, Cyber Kill Chain, and MITRE ATT&CK.
+- Practiced network traffic analysis and SIEM concepts using Wazuh.
+- Completed phishing analysis, threat intelligence, IOC analysis, and incident response exercises.
+- Prepared a full incident investigation capstone report.
+
+📂 [**View TechBiz Internship Portfolio →**](https://github.com/hamzamalik97/TechBiz-SOC-Analyst-Internship)
 
 <br/>
 
-<img src="https://img.shields.io/badge/NETWORKING-00D4FF?style=for-the-badge&labelColor=0d1117"/>
+### 🇵🇰 ISPR Summer Internship 2026
+
+**Sargodha Garrison · 27 July – 04 September 2026**
+
+- Participated in the ISPR Summer Internship programme.
+- Gained exposure to a structured professional and institutional environment.
+
+<br/>
+
+### 🌐 CCNA 200-301 — Training & Lab Track Completed
+
+- Completed CCNA 200-301 course study and practical lab track.
+- Practiced routing, switching, network protocols, and network security fundamentals.
+- Completed 21 hands-on networking labs using Cisco Packet Tracer.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ◈ Technical Skills & Tools
+
+<br/>
+
+<img src="https://img.shields.io/badge/SOC_OPERATIONS-00D4FF?style=for-the-badge&labelColor=0d1117"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Wazuh-10B981?style=for-the-badge&logo=securityscorecard&logoColor=white"/>
+<img src="https://img.shields.io/badge/SIEM-10B981?style=for-the-badge&logo=splunk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Log_Analysis-10B981?style=for-the-badge&logo=elastic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-E44D26?style=for-the-badge&logo=target&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NETWORKING-1BA0D7?style=for-the-badge&labelColor=0d1117"/>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
 <img src="https://img.shields.io/badge/Packet_Tracer-0057A8?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/OSPF_%7C_EIGRP-00D4FF?style=for-the-badge&logo=cloudflare&logoColor=0d1117"/>
+<img src="https://img.shields.io/badge/OSPF_%7C_EIGRP-00D4FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/VLAN_%7C_STP-0057A8?style=for-the-badge&logo=cisco&logoColor=white"/>
 <img src="https://img.shields.io/badge/ACLs-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/TCP%2FIP-00D4FF?style=for-the-badge&logo=internetcomputer&logoColor=0d1117"/>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/CYBERSECURITY_%26_LINUX-10B981?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/LINUX_%26_SECURITY-10B981?style=for-the-badge&labelColor=0d1117"/>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=0d1117"/>
 <img src="https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/SIEM_Concepts-10B981?style=for-the-badge&logo=splunk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Log_Analysis-10B981?style=for-the-badge&logo=elastic&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git_%26_GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 
 </div>
 
 <br/>
 
-<div align="center">
-
-| Domain | Concepts |
+| Domain | Practical Knowledge |
 |:---|:---|
+| 🛡️ **SOC Operations** | Security Monitoring · Alert Analysis · Log Investigation · Incident Response |
+| 🔍 **Threat Detection** | Windows Event Logs · Sysmon · MITRE ATT&CK · IOC Analysis |
+| 📊 **SIEM** | Wazuh · Event Ingestion · Security Monitoring · Rule Concepts |
+| 🐧 **Linux** | `grep` · `find` · Bash · User/Group Enumeration · File Permissions |
+| 🌐 **Networking** | TCP/IP · DNS · DHCP · ARP · ICMP · Routing · Switching |
 | 🔵 **Layer 2** | VLANs · Trunking · STP · RSTP · BPDU Guard |
-| 🟣 **Layer 3** | Static Routing · OSPF · EIGRP · Floating Static |
-| 🟤 **Inter-VLAN** | Router-on-a-Stick · Layer 3 Switch (SVI) |
-| 🔷 **Redundancy** | HSRP · Virtual IP · Active/Standby · Preempt |
-| 🟠 **Security** | Standard ACLs · Extended ACLs · Named ACLs · Wildcard Masks |
-| 🔶 **Protocols** | ARP · ICMP · TCP/UDP · CDP · LLDP · NTP · DNS · HTTP/S |
-| 🐧 **Linux** | `grep` · `find` · Log Analysis · User/Group Enum · File Permissions |
-| 🛡️ **Cybersecurity** | Log Correlation · Threat Detection · SIEM Concepts · Security Auditing |
-| ⬜ **Coming Soon** | NAT/PAT · DHCP · WAN · Wazuh · Splunk |
-
-</div>
+| 🟣 **Layer 3** | Static Routing · OSPF · EIGRP · Floating Static Routes |
+| 🔶 **Network Security** | Standard ACLs · Extended ACLs · Named ACLs · Wildcard Masks |
+| 🧪 **Security Labs** | Controlled Ransomware Simulation · Application-Scoped Event Logging |
+| 🧰 **Tools** | Wazuh · Wireshark · Cisco Packet Tracer · Docker · Git |
 
 ---
 
 <div align="center">
 
-## ◈ CCNA 200-301 Progress
+## ◈ Featured Cybersecurity Projects
 
 </div>
 
-```
-  ARP & ICMP          ██████████████████████  100%  ✦
-  Static Routing      ██████████████████████  100%  ✦
-  VLANs & Trunking    ██████████████████████  100%  ✦
-  STP / RSTP          ██████████████████████  100%  ✦
-  Inter-VLAN Routing  ██████████████████████  100%  ✦
-  OSPF                ██████████████████████  100%  ✦
-  EIGRP               ██████████████████████  100%  ✦
-  HSRP                ██████████████████████  100%  ✦
-  Transport Layer     ██████████████████████  100%  ✦
-  Standard ACLs       ██████████████████████  100%  ✦
-  Extended ACLs       ██████████████████████  100%  ✦
-  CDP / LLDP          ██████████████████████  100%  ✦
-  NTP                 ██████████████████████  100%  ✦
-  DNS & HTTP          ██████████████████████  100%  ✦
-  DHCP                ██████████████████████  100%  ✦
-  SNMP                ██████████████████████  100%  ✦
-  NAT / PAT           ░░░░░░░░░░░░░░░░░░░░░░    0%  ○
-  WAN Technologies    ░░░░░░░░░░░░░░░░░░░░░░    0%  ○
-```
+### 1. 🧠 AgenticDetect — AI-Assisted Detection Engineering
 
----
+**Final Year Project · In Development**
 
-<div align="center">
+A detection-engineering pipeline designed to assist in analyzing security events, mapping evidence to MITRE ATT&CK techniques, and generating Sigma detection rules.
 
-## ◈ Cybersecurity Analyst Journey
+- Hybrid retrieval using BM25 and semantic embeddings.
+- Qdrant vector database for knowledge retrieval.
+- MITRE ATT&CK technique mapping.
+- Sigma rule generation and validation workflow.
+- Wazuh-based validation and event ingestion.
 
-</div>
+**Focus:** Detection Engineering · RAG · MITRE ATT&CK · Sigma · Wazuh
 
-```
-  Linux Fundamentals    ██████████████████████  100%  ✦
-  User & Group Enum     ██████████████████████  100%  ✦
-  File Permissions      ██████████████████████  100%  ✦
-  grep / find / awk     ████████████████░░░░░░   75%  ◑
-  Log File Analysis     ████████████████░░░░░░   75%  ◑
-  SIEM Concepts         ████████░░░░░░░░░░░░░░   35%  ◑
-  Wazuh / Splunk        ░░░░░░░░░░░░░░░░░░░░░░    0%  ○
-  Threat Hunting        ░░░░░░░░░░░░░░░░░░░░░░    0%  ○
-```
+### 2. 🔐 Ransomware Simulation Lab
 
----
+A controlled lab project for understanding ransomware behavior and recovery workflows.
 
-<div align="center">
+- Built a contained ransomware simulation environment.
+- Examined file-impact and recovery behavior.
+- Tested recovery of affected sample files.
+- Documented the simulation and recovery process.
 
-## ◈ Featured Project
+**Focus:** Malware Analysis Concepts · Incident Response · Recovery · Security Labs
 
-<table>
-<tr>
-<td width="100%">
+### 3. ⌨️ Keylogger / Event-Logging Lab
 
-### 🖧 Cisco Packet Tracer Lab Repository
+A controlled application-scoped event-logging project built for security learning and event collection.
 
-**21 hands-on labs built while preparing for CCNA 200-301** — from ARP/ICMP fundamentals to OSPF, floating static routes, VLANs, STP, and router-on-a-stick configs.
+- Browser test-field event collection.
+- Controlled terminal event logging.
+- Python and Flask receiver.
+- Docker-based deployment.
+- JSONL event storage and dashboard-based review.
+
+**Safety scope:** Designed for a designated test environment, not system-wide or unauthorized monitoring.
+
+**Focus:** Python · Flask · Docker · HTTP/JSON · Event Logging
+
+### 4. 🖧 Cisco Packet Tracer Lab Repository
+
+**21 hands-on labs completed while studying CCNA 200-301.**
+
+- ARP and ICMP fundamentals.
+- Static and floating static routing.
+- VLAN segmentation and trunking.
+- STP/RSTP and BPDU Guard.
+- Inter-VLAN routing.
+- OSPF and EIGRP.
+- HSRP and ACL configurations.
 
 <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/CCNA_200--301-00D4FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CCNA_200--301-Completed-00D4FF?style=flat-square"/>
 <img src="https://img.shields.io/badge/Labs-21-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/Open_Source-brightgreen?style=flat-square"/>
-<img src="https://img.shields.io/badge/Language-Packet_Tracer_%2Epkt-blue?style=flat-square"/>
 
-**Includes:** ARP/ICMP · Static & Floating Routing · VLAN Segmentation · STP/RSTP with BPDU Guard · Layer 3 Inter-VLAN Routing · Router-on-a-Stick · OSPF with backup routes
-
-📂 [**View the full repository →**](https://github.com/hamzamalik97/-Best-for-cisco-packet-tracer-lab)
-
-</td>
-</tr>
-</table>
-
-</div>
+📂 [**View Cisco Packet Tracer Labs →**](https://github.com/hamzamalik97/-Best-for-cisco-packet-tracer-lab)
 
 ---
 
 <div align="center">
 
-## ◈ GitHub Stats
+## ◈ Learning Roadmap
+
+</div>
+
+```text
+SOC ANALYST & BLUE TEAM
+✓ Linux Fundamentals
+✓ Windows Event Logs & Event Viewer
+✓ Sysmon Fundamentals
+✓ Log Analysis & Investigation
+✓ SIEM Concepts
+✓ Wazuh Hands-on Lab
+✓ MITRE ATT&CK Fundamentals
+✓ Phishing & IOC Analysis
+✓ Incident Response Exercises
+→ Advanced Alert Triage
+→ Detection Engineering
+→ Threat Hunting
+
+NETWORKING — CCNA 200-301
+✓ Networking Fundamentals
+✓ ARP & ICMP
+✓ VLANs & Trunking
+✓ STP / RSTP
+✓ Static Routing
+✓ OSPF & EIGRP
+✓ HSRP
+✓ ACLs
+✓ DNS / DHCP / NTP / SNMP
+✓ 21 Hands-on Labs
+```
+
+---
+
+<div align="center">
+
+## ◈ GitHub Statistics
 
 <img src="https://github-readme-stats.vercel.app/api?username=hamzamalik97&show_icons=true&theme=dark&hide_border=true&title_color=00D4FF&icon_color=00D4FF&text_color=cdd9e5&bg_color=0d1117&count_private=true" height="165"/>
 &nbsp;&nbsp;
@@ -221,19 +303,24 @@ principle  : Build. Document. Share.
 
 <div align="center">
 
-## ◈ Connect
+## ◈ Connect With Me
 
 <a href="https://www.linkedin.com/in/hamza-malik-791ba8301/">
   <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
+<a href="https://github.com/hamzamalik97/TechBiz-SOC-Analyst-Internship">
+  <img src="https://img.shields.io/badge/TechBiz%20SOC%20Portfolio-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+&nbsp;
 <a href="https://github.com/hamzamalik97/-Best-for-cisco-packet-tracer-lab">
-  <img src="https://img.shields.io/badge/View%20CCNA%20Labs-00D4FF?style=for-the-badge&logo=github&logoColor=0d1117"/>
+  <img src="https://img.shields.io/badge/CCNA%20Labs-00D4FF?style=for-the-badge&logo=github&logoColor=0d1117"/>
 </a>
 
 <br/><br/>
 
 > *"An expert is a person who has made all the mistakes that can be made in a very narrow field."*
+>
 > — Niels Bohr
 
 </div>
