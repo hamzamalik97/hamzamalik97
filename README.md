@@ -13,6 +13,7 @@ I'm an Information Technology student at the University of Sargodha, focused on 
     <td valign="middle">
       <ul>
         <li><a href="https://www.linkedin.com/in/hamza-malik-791ba8301/">LinkedIn</a> — professional updates and networking</li>
+        <li><a href="https://tryhackme.com/p/MHAMZASIDDIQUESHAKER">TryHackMe</a> — cybersecurity learning and hands-on labs</li>
       </ul>
     </td>
     <td align="center" valign="middle" width="250">
@@ -49,15 +50,21 @@ I'm an Information Technology student at the University of Sargodha, focused on 
 ## Technical Skills
 
 <div align="center">
-  <img src="assets/icons/linux.svg" width="36" alt="Linux"/>
+  <img src="assets/icons/linux.svg" height="38" alt="Linux"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/python.svg" width="36" alt="Python"/>
+  <img src="assets/icons/python.svg" height="38" alt="Python"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/cisco.svg" width="36" alt="Cisco"/>
+  <img src="assets/icons/cisco.svg" height="38" alt="Cisco"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/git.svg" width="36" alt="Git"/>
+  <img src="assets/icons/git.svg" height="38" alt="Git"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/wireshark.svg" width="36" alt="Wireshark"/>
+  <img src="assets/icons/wireshark.svg" height="38" alt="Wireshark"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/wazuh.svg" height="38" alt="Wazuh"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/splunk.svg" height="38" alt="Splunk"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/mitre-attack.svg" height="32" alt="MITRE ATT&CK"/>
 </div>
 
 **Security Operations:** Wazuh, Sysmon, Windows Event Logs, SIEM monitoring
