@@ -13,8 +13,6 @@ I'm an Information Technology student at the University of Sargodha, focused on 
     <td valign="middle">
       <ul>
         <li><a href="https://www.linkedin.com/in/hamza-malik-791ba8301/">LinkedIn</a> — professional updates and networking</li>
-        <li><a href="https://github.com/hamzamalik97/TechBiz-SOC-Analyst-Internship">TechBiz SOC Internship</a> — practical security work and reports</li>
-        <li><a href="https://github.com/hamzamalik97/-Best-for-cisco-packet-tracer-lab">Cisco Packet Tracer Labs</a> — networking practice</li>
       </ul>
     </td>
     <td align="center" valign="middle" width="250">
@@ -23,11 +21,63 @@ I'm an Information Technology student at the University of Sargodha, focused on 
   </tr>
 </table>
 
-## What I'm working on
+## Featured Projects
 
-Developing **AgenticDetect**, my final-year project: an AI-assisted detection engineering pipeline focused on MITRE ATT&CK mapping, Sigma rule generation, and Wazuh validation.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/hamzamalik97/TechBiz-SOC-Analyst-Internship">TechBiz SOC Analyst Internship</a></strong>
+      <p>Practical SOC training, security monitoring exercises, and investigation documentation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/hamzamalik97/soc-linux-training">SOC Linux Training</a></strong>
+      <p>Linux fundamentals and hands-on practice relevant to security operations.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/hamzamalik97/-Best-for-cisco-packet-tracer-lab">Cisco Packet Tracer Labs</a></strong>
+      <p>Networking configurations, practical labs, and troubleshooting.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>AgenticDetect — Final-Year Project</strong>
+      <p>Currently in development. AI-assisted detection engineering focused on MITRE ATT&CK mapping, Sigma generation, and Wazuh validation.</p>
+    </td>
+  </tr>
+</table>
 
-I'm also strengthening my SOC investigation skills through Windows Event Logs, Sysmon, SIEM monitoring, and hands-on blue-team labs.
+## Technical Skills
+
+<div align="center">
+  <img src="assets/icons/linux.svg" width="36" alt="Linux"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/python.svg" width="36" alt="Python"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/cisco.svg" width="36" alt="Cisco"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/git.svg" width="36" alt="Git"/>
+  &nbsp;&nbsp;
+  <img src="assets/icons/wireshark.svg" width="36" alt="Wireshark"/>
+</div>
+
+**Security Operations:** Wazuh, Sysmon, Windows Event Logs, SIEM monitoring
+
+**Detection & Threat Analysis:** MITRE ATT&CK, Sigma, log analysis, security event investigation
+
+**Systems & Networking:** Windows, Linux, TCP/IP, Cisco networking
+
+## Training & Experience
+
+- Google Cybersecurity Professional Certificate
+- TryHackMe SOC Foundation — Completed
+- TryHackMe SOC Level 1 — In Progress
+- CCNA 200-301 coursework — Completed
+- ISPR Summer Internship 2026
+- TechBiz SOC Analyst Internship
+
+## Current Focus
+
+Windows security architecture, process investigation, Event IDs, Sysmon telemetry, PowerShell analysis, and blue-team detection workflows.
 
 ## GitHub Stats & Streak
 
