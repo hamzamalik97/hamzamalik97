@@ -60,11 +60,11 @@ I'm an Information Technology student at the University of Sargodha, focused on 
   &nbsp;&nbsp;
   <img src="assets/icons/wireshark.svg" height="38" alt="Wireshark"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/wazuh.svg" height="38" alt="Wazuh"/>
-  &nbsp;&nbsp;
   <img src="assets/icons/splunk.svg" height="38" alt="Splunk"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/mitre-attack.svg" height="32" alt="MITRE ATT&CK"/>
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logoColor=white" height="28" alt="Wazuh"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-9B1C31?style=for-the-badge&logoColor=white" height="28" alt="MITRE ATT&CK"/>
 </div>
 
 **Security Operations:** Wazuh, Sysmon, Windows Event Logs, SIEM monitoring
