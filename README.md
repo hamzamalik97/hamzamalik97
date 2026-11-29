@@ -50,15 +50,13 @@ I'm an Information Technology student at the University of Sargodha, focused on 
 ## Technical Skills
 
 <div align="center">
-  <img src="assets/icons/linux.svg" height="48" alt="Linux Tux"/>
+  <img src="assets/icons/linux.svg" height="48" alt="Linux"/>
   &nbsp;&nbsp;
   <img src="assets/icons/python.svg" height="42" alt="Python"/>
   &nbsp;&nbsp;
   <img src="assets/icons/cisco.svg" height="42" alt="Cisco"/>
   &nbsp;&nbsp;
   <img src="assets/icons/git.svg" height="38" alt="Git"/>
-  &nbsp;&nbsp;
-  <img src="assets/icons/wireshark.svg" height="38" alt="Wireshark"/>
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Splunk-FF6B00?style=for-the-badge&logoColor=white" height="28" alt="Splunk"/>
   &nbsp;&nbsp;
