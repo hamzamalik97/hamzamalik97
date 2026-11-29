@@ -50,21 +50,21 @@ I'm an Information Technology student at the University of Sargodha, focused on 
 ## Technical Skills
 
 <div align="center">
-  <img src="assets/icons/linux.svg" height="38" alt="Linux"/>
+  <img src="assets/icons/linux.svg" height="48" alt="Linux Tux"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/python.svg" height="38" alt="Python"/>
+  <img src="assets/icons/python.svg" height="42" alt="Python"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/cisco.svg" height="38" alt="Cisco"/>
+  <img src="assets/icons/cisco.svg" height="42" alt="Cisco"/>
   &nbsp;&nbsp;
   <img src="assets/icons/git.svg" height="38" alt="Git"/>
   &nbsp;&nbsp;
   <img src="assets/icons/wireshark.svg" height="38" alt="Wireshark"/>
   &nbsp;&nbsp;
-  <img src="assets/icons/splunk.svg" height="38" alt="Splunk"/>
+  <img src="assets/icons/splunk.svg" height="34" alt="Splunk"/>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logoColor=white" height="28" alt="Wazuh"/>
+  <img src="assets/icons/wazuh.svg" height="34" alt="Wazuh"/>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-9B1C31?style=for-the-badge&logoColor=white" height="28" alt="MITRE ATT&CK"/>
+  <img src="assets/icons/mitre-attack.svg" height="34" alt="MITRE ATT&CK"/>
 </div>
 
 **Security Operations:** Wazuh, Sysmon, Windows Event Logs, SIEM monitoring
