@@ -1,7 +1,9 @@
 # Hi, I'm Hamza 👋
 
+**Aspiring SOC Analyst | Cybersecurity | SIEM & Security Monitoring**
+
 <div align="center">
-  <img src="assets/hamza-banner.png" width="100%" alt="Hamza Malik — SOC Analyst, Cybersecurity and Network Security"/>
+  <img src="assets/hamza-banner.png" width="100%" alt="Hamza Malik — Aspiring SOC Analyst | Cybersecurity | SIEM & Security Monitoring"/>
 </div>
 
 I'm an Information Technology student at the University of Sargodha, focused on **Security Operations (SOC), cybersecurity analysis, and network security**. I enjoy investigating security events, understanding attacker behavior, and building practical defensive security skills.
@@ -47,6 +49,13 @@ I'm an Information Technology student at the University of Sargodha, focused on 
   </tr>
 </table>
 
+
+### TryHackMe Advent of Cyber 2026
+
+Hands-on cybersecurity challenges covering phishing analysis, security awareness, investigation techniques, and blue-team fundamentals, documented through daily technical write-ups.
+
+[View Repository](https://github.com/hamzamalik97/tryhackme-advent-of-cyber-2026)
+
 ## Technical Skills
 
 <div align="center">
@@ -79,10 +88,11 @@ I'm an Information Technology student at the University of Sargodha, focused on 
 - CCNA 200-301 coursework — Completed
 - ISPR Summer Internship 2026
 - TechBiz SOC Analyst Internship
+- TryHackMe Advent of Cyber 2026 — In Progress
 
 ## Current Focus
 
-Windows security architecture, process investigation, Event IDs, Sysmon telemetry, PowerShell analysis, and blue-team detection workflows.
+Windows security architecture, process investigation, Windows Event IDs, Sysmon telemetry, phishing analysis, email security, PowerShell analysis, and blue-team detection workflows.
 
 ## GitHub Stats & Streak
 
