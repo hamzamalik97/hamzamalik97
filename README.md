@@ -105,3 +105,12 @@ Windows security architecture, process investigation, Windows Event IDs, Sysmon 
 ---
 
 *Build. Investigate. Document. Share.*
+
+---
+
+### Current Learning Goals
+
+- Strengthen Windows Event Log investigation skills.
+- Practice SIEM alert analysis with Wazuh.
+- Improve phishing and email security investigation.
+- Develop practical SOC Level 1 incident-handling skills.
